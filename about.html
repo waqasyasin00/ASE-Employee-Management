@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Employee Management System</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-zinc-50 text-zinc-900 flex flex-col min-h-screen">
+
+    <nav class="navbar border-b border-zinc-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <img src="images/logo.png" alt="ASE Logo" class="h-12 w-auto" onerror="this.src='https://via.placeholder.com/48x48/0284c8/ffffff?text=ASE'">
+                <div>
+                    <span class="font-semibold text-2xl tracking-tight text-white">Allied</span>
+                    <span class="font-semibold text-2xl tracking-tight text-sky-400">Software</span>
+                </div>
+            </div>
+            
+            <ul class="flex items-center gap-8 text-sm font-medium text-white">
+                <li><a href="index.html" class="nav-link">Dashboard</a></li>
+                <li><a href="register.html" class="nav-link">Register Employee</a></li>
+                <li><a href="employees.html" class="nav-link">Employee List</a></li>
+                <li><a href="about.html" class="nav-link active">About Company</a></li>
+            </ul>
+            
+            <a href="register.html" id="add-employee-btn" class="action-btn">
+                <i class="fas fa-plus"></i> Add Employee
+            </a>
+        </div>
+    </nav>
+
+    <header class="section-header">
+        <h1 class="text-3xl font-bold tracking-tight text-white mb-2">About Our Company</h1>
+        <p class="text-zinc-400 text-sm">Discover our core values, structural workflows, and enterprise technologies roadmap.</p>
+    </header>
+
+    <main class="max-w-7xl mx-auto w-full px-6 py-12 flex-grow space-y-12">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <div class="card-animate bg-white rounded-3xl p-8 shadow-sm border border-zinc-200">
+                <div class="w-14 h-14 bg-sky-100 text-sky-600 rounded-2xl flex items-center justify-center text-2xl mb-6">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-zinc-900 mb-4">Our Mission</h2>
+                <p class="text-zinc-600 leading-relaxed text-sm">
+                    To deliver exceptionally robust, highly optimized, and scalable enterprise software systems tailored to automate traditional enterprise data operations while engineering the next generation of computing professionals.
+                </p>
+            </div>
+
+            <div class="card-animate bg-white rounded-3xl p-8 shadow-sm border border-zinc-200">
+                <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-2xl flex items-center justify-center text-2xl mb-6">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-zinc-900 mb-4">Our Vision</h2>
+                <p class="text-zinc-600 leading-relaxed text-sm">
+                    To revolutionize corporate operations by establishing fully streamlined system automation standards, converting complex workspace tasks into single-click intuitive software ecosystems.
+                </p>
+            </div>
+
+        </div>
+
+        <section class="bg-zinc-100 rounded-3xl p-8 border border-zinc-200">
+            <h3 class="text-2xl font-bold text-zinc-800 text-center mb-8">Corporate Services</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-zinc-100">
+                    <i class="fas fa-window-restore text-sky-500 text-2xl mb-4"></i>
+                    <h4 class="font-bold text-zinc-800 mb-2">Enterprise Web Portals</h4>
+                    <p class="text-xs text-zinc-500 leading-relaxed">High-availability internal corporate hubs built using cutting-edge distributed data frameworks.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-zinc-100">
+                    <i class="fas fa-cubes text-purple-500 text-2xl mb-4"></i>
+                    <h4 class="font-bold text-zinc-800 mb-2">Cloud Infrastructure</h4>
+                    <p class="text-xs text-zinc-500 leading-relaxed">System micro-services deployment, database tracking orchestration, and safe environment pipelines.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-zinc-100">
+                    <i class="fas fa-shield-halved text-emerald-500 text-2xl mb-4"></i>
+                    <h4 class="font-bold text-zinc-800 mb-2">System Performance Auditing</h4>
+                    <p class="text-xs text-zinc-500 leading-relaxed">Real-time data synchronization tracing, layout diagnostics, and infrastructure optimization.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <div class="bg-white rounded-3xl p-8 shadow-sm border border-zinc-200">
+                <h3 class="text-xl font-bold text-zinc-900 mb-6 flex items-center gap-2">
+                    <i class="fas fa-microchip text-sky-500"></i> Core Technologies
+                </h3>
+                <div class="flex flex-wrap gap-2.5">
+                    <span class="px-3 py-1.5 bg-zinc-100 text-zinc-700 rounded-lg text-xs font-semibold">HTML5 / CSS3</span>
+                    <span class="px-3 py-1.5 bg-zinc-100 text-zinc-700 rounded-lg text-xs font-semibold">Tailwind CSS Engine</span>
+                    <span class="px-3 py-1.5 bg-zinc-100 text-zinc-700 rounded-lg text-xs font-semibold">JavaScript ES6+</span>
+                    <span class="px-3 py-1.5 bg-zinc-100 text-zinc-700 rounded-lg text-xs font-semibold">Node.js Engine</span>
+                    <span class="px-3 py-1.5 bg-zinc-100 text-zinc-700 rounded-lg text-xs font-semibold">MERN Technology Stack</span>
+                    <span class="px-3 py-1.5 bg-zinc-100 text-zinc-700 rounded-lg text-xs font-semibold">Version Control Ecosystem</span>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl p-8 shadow-sm border border-zinc-200">
+                <h3 class="text-xl font-bold text-zinc-900 mb-6 flex items-center gap-2">
+                    <i class="fas fa-graduation-cap text-purple-500"></i> Internship Programs
+                </h3>
+                <ul class="space-y-3 text-sm text-zinc-600">
+                    <li class="flex items-center gap-2.5">
+                        <i class="fas fa-circle-check text-emerald-500"></i> 
+                        <span>Full-Scale MERN Stack Application Development Framework</span>
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                        <i class="fas fa-circle-check text-emerald-500"></i> 
+                        <span>Professional DevOps Automated Branch Pipelines</span>
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                        <i class="fas fa-circle-check text-emerald-500"></i> 
+                        <span>Production Optimization, Live Deployment, and Tracing Logs</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="bg-zinc-900 text-zinc-400 mt-auto">
+        <div class="max-w-7xl mx-auto px-6 py-10">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                <div class="flex items-center gap-3">
+                    <img src="images/logo.png" alt="ASE Logo" class="h-10 w-auto" onerror="this.src='https://via.placeholder.com/40x40/0284c8/ffffff?text=ASE'">
+                    <div class="text-white text-xl font-semibold">Allied Software Engineers</div>
+                </div>
+                
+                <div class="text-sm text-left">
+                    &copy; 2026 Allied Software Engineers<br>
+                    "Software Solutions that Work. Innovation that Inspires"<br>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const currentPage = window.location.pathname.split("/").pop();
+            if (currentPage !== "index.html" && currentPage !== "") {
+                const addBtn = document.getElementById("add-employee-btn");
+                if (addBtn) addBtn.style.display = "none";
+            }
+        });
+    </script>
+</body>
+</html>
