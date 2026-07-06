@@ -27,10 +27,6 @@
                 <li><a href="employees.html" class="nav-link">Employee List</a></li>
                 <li><a href="about.html" class="nav-link">About Company</a></li>
             </ul>
-           
-            <a href="register.html" id="add-employee-btn" class="action-btn">
-                <i class="fas fa-plus"></i> Add Employee
-            </a>
         </div>
     </nav>
 
@@ -128,21 +124,12 @@
                 <div class="text-sm text-left">
                     &copy; 2026 Allied Software Engineers<br>
                     "Software Solutions that Work. Innovation that Inspires"<br>
+                    <span class="text-zinc-500">Enterprise Core Administration Portal</span>
                 </div>
             </div>
         </div>
     </footer>
 
     <script src="js/validation.js"></script>
-    
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            const currentPage = window.location.pathname.split("/").pop();
-            if (currentPage !== "index.html" && currentPage !== "") {
-                const addBtn = document.getElementById("add-employee-btn");
-                if (addBtn) addBtn.style.display = "none";
-            }
-        });
-    </script>
 </body>
 </html>
